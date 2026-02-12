@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create an account</title>
+     <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+</head>
+<body>
+    <form>
+        <label>Username:</label><br>
+        <input type="text" placeholder="enter your name">
+        <br>
+        <label>Password: (must contain at least one letter, one number and be ten characters long)</label><br>
+        <input type="password" id="pword"><br>
+        <button type="button" py-click="check_password">Submit</button>
+    </form>
+
+    <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
