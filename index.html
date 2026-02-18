@@ -6,8 +6,50 @@
     <title>Create an account</title>
      <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
     <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+<style>
+    body {
+        background-color: #598392;
+        color: #FFFFEA;
+        font-size: 30px;
+        text-align: center;
+    }
+    .container {
+        background-color: #EFBC9B;
+    color: black;
+    text-align: center;
+    font-size: 32px;
+    }
+    ul {
+    list-style-type: none;
+    background-color: #758173;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    color: #FFFFEA;
+    font-size: 36px;
+    text-align: center;
+    width: 100%;
+}
+
+    ul, li {
+    float: left; 
+    }
+    a {
+    color: inherit;
+}
+
+</style>
 </head>
 <body>
+    <div>
+        <ul>
+            <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjUvQbhS8x9R3mRK37tdOL5Tl47qdvZtoWkw&s" width="70px" height="70px"></li>
+            <li>OBMC Intramurals: Account Creator</li>
+            <li><a href="http://127.0.0.1:5500/sw2/index.html" target="_blank">Team Verifier</a></li>
+            <li><a href="http://127.0.0.1:5500/Project/index.html" target="_blank">Main Website</a></li>
+            </ul>
+    </div> <br>
+    <div class="container">
     <form>
         <label>Username:</label><br>
         <input type="text" placeholder="enter your name">
@@ -16,8 +58,9 @@
         <input type="password" id="pword"><br>
         <button type="button" py-click="check_password">Submit</button>
     </form>
-
-    <div id="output"></div>
+</div>
+    <div id="output" class="container"></div>
+    
 
     <py-script src="main.py"></py-script>
 </body>
