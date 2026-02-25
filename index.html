@@ -8,9 +8,9 @@
     <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
 <style>
     body {
-        background-color: #598392;
+        background-color: #702632;
         color: #FFFFEA;
-        font-size: 30px;
+        font-size: 25px;
         text-align: center;
     }
     .container {
@@ -21,7 +21,7 @@
     }
     ul {
     list-style-type: none;
-    background-color: #758173;
+    background-color: #D5A021;
     margin: 0;
     padding: 0;
     overflow: hidden;
@@ -37,7 +37,17 @@
     a {
     color: inherit;
 }
-
+    #subBtn {
+        width: 60px;
+        height: 50px;
+        border-radius: auto;
+        background-color: #702632;
+        color: #ffffea;
+    }
+    .container.mb-3.mt-3 {
+        background-color: #D5A021;
+        color: #702632;
+    }
 </style>
 </head>
 <body>
@@ -45,10 +55,12 @@
         <ul>
             <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjUvQbhS8x9R3mRK37tdOL5Tl47qdvZtoWkw&s" width="70px" height="70px"></li>
             <li>OBMC Intramurals: Account Creator</li>
-            <li><a href="http://127.0.0.1:5500/sw2/index.html" target="_blank">Team Verifier</a></li>
+            <li><a href="https://ginobenedictramos-17.github.io/GH_ICT10_Q3SW2_Ramos_Gino/" target="_blank">Team Verifier</a></li>
             <li><a href="http://127.0.0.1:5500/Project/index.html" target="_blank">Main Website</a></li>
             </ul>
     </div> <br>
+    <h1>Intrams Account Creator</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Default_pfp.jpg" width="180px" height="180px">
     <div class="container">
     <form>
         <label>Username:</label><br>
@@ -56,10 +68,10 @@
         <br>
         <label>Password: (must contain at least one letter, one number and be ten characters long)</label><br>
         <input type="password" id="pword"><br>
-        <button type="button" py-click="check_password">Submit</button>
+        <button type="button" id="subBtn" py-click="check_password">Submit</button>
     </form>
-</div>
-    <div id="output" class="container"></div>
+</div> <br>
+    <div id="output" class="container mb-3 mt-3"></div>
     
 
     <py-script src="main.py"></py-script>
